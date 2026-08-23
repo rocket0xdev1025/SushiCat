@@ -1,0 +1,6 @@
+2026/08/24-00:00:55.703 ddf8 Creating DB C:\Users\Tony\Downloads\SOL\SushiCat\_preview\chrome-profile\Default\WebStorage\3\IndexedDB\indexeddb.leveldb since it was missing.
+2026/08/24-00:00:55.710 ddf8 Reusing MANIFEST C:\Users\Tony\Downloads\SOL\SushiCat\_preview\chrome-profile\Default\WebStorage\3\IndexedDB\indexeddb.leveldb/MANIFEST-000001
+2026/08/24-00:00:55.718 dbe4 Level-0 table #5: started
+2026/08/24-00:00:55.720 dbe4 Level-0 table #5: 1270 bytes OK
+2026/08/24-00:00:55.722 dbe4 Delete type=0 #3
+2026/08/24-00:00:55.723 e6a4 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

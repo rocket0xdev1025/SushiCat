@@ -68,8 +68,8 @@
     };
   </script>
   <style>
-    :root { --ca: "TBA"; }
-    html { scroll-behavior: smooth; background: #120A07; }
+    :root { --ca: "wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump"; }
+    html { scroll-behavior: smooth; background: #120A07; overflow-x: hidden; }
     body {
       font-family: Nunito, system-ui, sans-serif;
       color: #FFF6EA;
@@ -106,7 +106,10 @@
 
     .noren {
       display: grid;
-      grid-template-columns: repeat(7, 1fr);
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      width: 100%;
+      max-width: 100%;
+      overflow: hidden;
       height: 42px;
       background: #8B1E1E;
       border-bottom: 4px solid #1A140F;
@@ -115,10 +118,13 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      min-width: 0;
+      overflow: hidden;
       border-right: 3px solid #1A140F;
       font-family: "Zen Maru Gothic", sans-serif;
       font-weight: 900;
-      letter-spacing: 0.08em;
+      font-size: 13px;
+      letter-spacing: 0.04em;
       color: #F0C14B;
       text-shadow: 0 2px 0 #3A0C0C;
     }
@@ -136,7 +142,7 @@
         linear-gradient(180deg, #FFF8F0 0%, #F3E2C8 100%);
       color: #2A1A12;
       border: 3px solid #1A140F;
-      box-shadow: 0 10px 0 #1A140F, 0 22px 40px rgba(8,4,2,0.45);
+      box-shadow: 0 8px 0 #1A140F, 0 18px 32px rgba(8,4,2,0.45);
     }
     .wood-card {
       background: linear-gradient(180deg, rgba(74,46,28,0.55), rgba(28,17,12,0.82));
@@ -247,19 +253,19 @@
   <div class="sakura" style="left:78%; animation-delay:8s; animation-duration:18s"></div>
   <div class="sakura" style="left:91%; width:8px; height:8px; animation-delay:4.2s"></div>
 
-  <div class="relative z-10">
+  <div class="relative z-10 w-full max-w-full overflow-x-hidden">
     <!-- Noren entrance -->
     <div class="noren" aria-hidden="true">
-      <span>寿</span><span>司</span><span>猫</span><span>$SUSHI</span><span>寿</span><span>司</span><span>猫</span>
+      <span>寿</span><span>司</span><span>猫</span><span>鮨</span><span>寿</span><span>司</span><span>猫</span>
     </div>
 
     <header class="sticky top-0 z-50 wood-nav">
       <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-        <a href="#top" class="flex items-center gap-3 group">
-          <img src="logo.png" alt="Sushi Cat logo" class="w-12 h-12 rounded-full object-cover bg-rice ring-2 ring-lantern/70 group-hover:ring-salmon transition animate-bob" />
-          <div>
-            <p class="font-display text-lg sm:text-xl leading-none tracking-wide">Sushi Cat</p>
-            <p class="font-jp text-[11px] text-lantern tracking-[0.28em]">$SUSHI · 寿司猫</p>
+        <a href="#top" class="flex items-center gap-2 sm:gap-3 min-w-0 group">
+          <img src="logo.png" alt="Sushi Cat logo" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover bg-rice ring-2 ring-lantern/70 group-hover:ring-salmon transition animate-bob shrink-0" />
+          <div class="min-w-0">
+            <p class="font-display text-base sm:text-xl leading-none tracking-wide truncate">Sushi Cat</p>
+            <p class="font-jp text-[10px] sm:text-[11px] text-lantern tracking-[0.22em]">$SUSHI · 寿司猫</p>
           </div>
         </a>
 
@@ -270,17 +276,17 @@
           <a href="#community" class="hover:text-lantern transition">Community</a>
         </nav>
 
-        <div class="flex items-center gap-2 sm:gap-3">
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
           <a href="https://t.me/SushiCatPump" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full overflow-hidden ring-2 ring-lantern/50 hover:scale-110 transition" aria-label="Telegram">
             <img src="tg.png" alt="Telegram" class="w-full h-full object-cover" />
           </a>
           <a href="https://x.com/SushiCatPump" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full overflow-hidden bg-black ring-2 ring-lantern/50 hover:scale-110 transition" aria-label="X / Twitter">
             <img src="x.png" alt="X" class="w-full h-full object-cover" />
           </a>
-          <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=TBA" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex shine-btn font-display text-sm px-4 py-2 rounded-full border-2 border-rice/80 shadow-salmon hover:-translate-y-0.5 transition">
+          <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex shine-btn font-display text-sm px-4 py-2 rounded-full border-2 border-rice/80 shadow-salmon hover:-translate-y-0.5 transition">
             Buy Now
           </a>
-          <button type="button" id="menu-btn" class="md:hidden w-10 h-10 rounded-xl bg-wood-mid border border-lantern/40" aria-label="Open menu" aria-expanded="false">
+          <button type="button" id="menu-btn" class="md:hidden w-10 h-10 rounded-xl bg-salmon text-rice border-2 border-rice/70" aria-label="Open menu" aria-expanded="false">
             <svg viewBox="0 0 24 24" class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
           </button>
         </div>
@@ -290,7 +296,7 @@
         <a href="#howto" class="block py-2 text-cream">How to Buy</a>
         <a href="#chart" class="block py-2 text-cream">Chart</a>
         <a href="#community" class="block py-2 text-cream">Community</a>
-        <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=TBA" target="_blank" rel="noopener noreferrer" class="block shine-btn text-center py-2 rounded-full border-2 border-rice/70">Buy Now</a>
+        <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="block shine-btn text-center py-2 rounded-full border-2 border-rice/70">Buy Now</a>
       </div>
     </header>
 
@@ -323,32 +329,32 @@
             <img src="logo.png" alt="Sushi Cat — ginger kitten nigiri" class="relative w-full h-full rounded-full object-cover bg-rice ring-[6px] ring-nori shadow-lantern animate-bob" />
           </div>
 
-          <p class="mt-5 font-jp font-bold text-lantern tracking-[0.42em] text-sm">寿司猫 · $SUSHI</p>
-          <h1 class="font-display text-5xl sm:text-6xl md:text-7xl stroke-title leading-none mt-2">
+          <p class="mt-5 font-jp font-bold text-lantern tracking-[0.35em] sm:tracking-[0.42em] text-xs sm:text-sm">寿司猫 · $SUSHI</p>
+          <h1 class="font-display text-[2.6rem] sm:text-6xl md:text-7xl stroke-title leading-none mt-2">
             Sushi <span class="text-salmon-glow">Cat</span>
           </h1>
-          <p class="mt-5 max-w-2xl mx-auto text-base sm:text-lg text-cream/90 leading-relaxed">
+          <p class="mt-5 max-w-2xl mx-auto text-base sm:text-lg text-cream/90 leading-relaxed px-1">
             Sushi Cat rolls into Solana with fresh memes, tasty vibes, and nonstop purr-powered community energy.
           </p>
           <p class="mt-2 font-jp font-bold text-salmon-glow tracking-wide">Tonight’s omakase is $SUSHI.</p>
 
           <div class="mt-8 max-w-xl mx-auto">
-            <div class="flex items-stretch rounded-full overflow-hidden border-[3px] border-nori shadow-plate bg-rice">
+            <div class="flex items-stretch w-full rounded-full overflow-hidden border-[3px] border-nori shadow-plate bg-rice">
               <span class="bg-salmon text-rice font-display text-xs sm:text-sm px-4 sm:px-5 flex items-center">CA</span>
-              <code id="ca-text" class="flex-1 font-mono text-wood text-sm sm:text-base px-3 sm:px-4 py-3 truncate text-left">TBA</code>
-              <button type="button" id="copy-ca" class="bg-nori hover:bg-black text-rice font-display text-sm px-4 sm:px-5 transition" aria-label="Copy contract address">
+              <code id="ca-text" class="flex-1 min-w-0 font-mono text-wood text-sm sm:text-base px-3 sm:px-4 py-3 truncate text-left">wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump</code>
+              <button type="button" id="copy-ca" class="shrink-0 bg-nori hover:bg-black text-rice font-display text-sm px-4 sm:px-5 transition" aria-label="Copy contract address">
                 Copy
               </button>
             </div>
             <p class="mt-2 text-xs text-cream/70">Always paste and check the CA before you swap.</p>
           </div>
 
-          <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
-            <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=TBA" target="_blank" rel="noopener noreferrer" class="shine-btn inline-flex items-center gap-2 text-rice font-display text-lg px-8 py-3.5 rounded-full border-[3px] border-rice/90 shadow-salmon hover:-translate-y-1 transition">
+          <div class="mt-7 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center gap-3 px-2">
+            <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="shine-btn inline-flex items-center justify-center gap-2 text-rice font-display text-lg px-8 py-3.5 rounded-full border-[3px] border-rice/90 shadow-salmon hover:-translate-y-1 transition w-full sm:w-auto">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.5 2.4 1.6 4 4 4.8-2.4.6-3.5 2.2-4 4.8-.5-2.6-1.6-4.2-4-4.8 2.4-.8 3.5-2.4 4-4.8zM4 14h7l-1 8 10-12H13l1-8L4 14z"/></svg>
               Buy Now
             </a>
-            <a href="https://dexscreener.com/solana/TBA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-rice text-wood font-display text-lg px-8 py-3.5 rounded-full border-[3px] border-nori shadow-plate hover:-translate-y-1 transition">
+            <a href="https://dexscreener.com/solana/wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-rice text-wood font-display text-lg px-8 py-3.5 rounded-full border-[3px] border-nori shadow-plate hover:-translate-y-1 transition w-full sm:w-auto">
               <svg class="w-5 h-5 text-salmon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 16l5-5 4 4 7-8"/><path d="M14 7h6v6"/></svg>
               Chart
             </a>
@@ -376,7 +382,7 @@
         <div class="max-w-6xl mx-auto px-4">
           <div class="text-center mb-12 reveal">
             <p class="font-jp font-bold text-lantern text-xs tracking-[0.35em]">本日のメニュー</p>
-            <h2 class="font-display text-4xl sm:text-5xl mt-2 stroke-title">Tonight’s omakase</h2>
+            <h2 class="font-display text-3xl sm:text-5xl mt-2 stroke-title px-2">Tonight’s omakase</h2>
             <div class="chopstick w-40 mx-auto mt-5"></div>
             <p class="mt-5 max-w-2xl mx-auto text-cream/85">
               One ginger kitten. One shrimp nigiri. Infinite community energy. Sushi Cat is the Solana meme that smells like soy, looks like dinner, and never stops purring.
@@ -413,7 +419,7 @@
         <div class="max-w-6xl mx-auto px-4">
           <div class="text-center mb-12 reveal">
             <p class="font-jp font-bold text-lantern text-xs tracking-[0.35em]">おまかせ 四品</p>
-            <h2 class="font-display text-4xl sm:text-5xl mt-2 stroke-title">How to Buy</h2>
+            <h2 class="font-display text-3xl sm:text-5xl mt-2 stroke-title px-2">How to Buy</h2>
             <div class="chopstick w-40 mx-auto mt-5"></div>
             <p class="mt-5 max-w-2xl mx-auto text-cream/85">
               $SUSHI lives on Solana. Four courses from wallet to nigiri — grab a seat at the counter and order with SOL.
@@ -423,13 +429,13 @@
           <ol class="grid md:grid-cols-2 gap-6">
             <li class="reveal rice-card rounded-3xl p-6 flex gap-4">
               <div class="shrink-0">
-                <div class="w-16 h-16 rounded-full bg-nori text-lantern flex flex-col items-center justify-center border-2 border-salmon">
-                  <span class="font-jp text-[10px] tracking-widest">一</span>
-                  <span class="font-display text-xl leading-none">1</span>
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-nori text-lantern flex flex-col items-center justify-center border-2 border-salmon">
+                  <span class="font-jp text-[11px] tracking-widest leading-none">一</span>
+                  <span class="font-display text-lg sm:text-xl leading-none">1</span>
                 </div>
               </div>
               <div>
-                <h3 class="font-display text-2xl">Set the table — get a wallet</h3>
+                <h3 class="font-display text-xl sm:text-2xl">Set the table — get a wallet</h3>
                 <p class="mt-2 text-wood/80 leading-relaxed">Install <strong>Phantom</strong> or <strong>Solflare</strong> (browser or phone). Create a wallet and lock your seed phrase somewhere offline. That’s your personal sushi counter for $SUSHI.</p>
               </div>
             </li>
@@ -441,7 +447,7 @@
                 </div>
               </div>
               <div>
-                <h3 class="font-display text-2xl">Pour the soy — add SOL</h3>
+                <h3 class="font-display text-xl sm:text-2xl">Pour the soy — add SOL</h3>
                 <p class="mt-2 text-wood/80 leading-relaxed">Buy SOL on Coinbase, Binance, Kraken, or any major exchange. Withdraw it to your Solana wallet. Keep a little extra SOL for network fees — every kitchen has a cover charge.</p>
               </div>
             </li>
@@ -453,7 +459,7 @@
                 </div>
               </div>
               <div>
-                <h3 class="font-display text-2xl">Place the order — open the swap</h3>
+                <h3 class="font-display text-xl sm:text-2xl">Place the order — open the swap</h3>
                 <p class="mt-2 text-wood/80 leading-relaxed">Hit <strong>Buy Now</strong>. That opens pump.fun with SOL as input and $SUSHI as output. Connect the wallet you just funded and you’re at the chef’s counter.</p>
               </div>
             </li>
@@ -465,18 +471,18 @@
                 </div>
               </div>
               <div>
-                <h3 class="font-display text-2xl">Eat the nigiri — swap for $SUSHI</h3>
+                <h3 class="font-display text-xl sm:text-2xl">Eat the nigiri — swap for $SUSHI</h3>
                 <p class="mt-2 text-wood/80 leading-relaxed">Paste the contract address, confirm the swap, and Sushi Cat lands in your wallet. Then open the chart and join the purr.</p>
                 <button type="button" class="copy-ca mt-3 inline-flex items-center gap-2 text-sm font-display bg-salmon text-rice px-3 py-1.5 rounded-full">
-                  Copy CA · <span class="font-mono font-semibold">TBA</span>
+                  Copy CA · <span class="font-mono font-semibold">wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump</span>
                 </button>
               </div>
             </li>
           </ol>
 
           <div class="mt-10 flex flex-wrap justify-center gap-3 reveal">
-            <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=TBA" target="_blank" rel="noopener noreferrer" class="shine-btn inline-flex items-center gap-2 text-rice font-display px-8 py-3 rounded-full border-[3px] border-rice/90 shadow-salmon hover:-translate-y-1 transition">Buy Now</a>
-            <a href="https://dexscreener.com/solana/TBA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-rice text-wood font-display px-8 py-3 rounded-full border-[3px] border-nori shadow-plate hover:-translate-y-1 transition">Open Chart</a>
+            <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="shine-btn inline-flex items-center gap-2 text-rice font-display px-8 py-3 rounded-full border-[3px] border-rice/90 shadow-salmon hover:-translate-y-1 transition">Buy Now</a>
+            <a href="https://dexscreener.com/solana/wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-rice text-wood font-display px-8 py-3 rounded-full border-[3px] border-nori shadow-plate hover:-translate-y-1 transition">Open Chart</a>
           </div>
         </div>
       </section>
@@ -486,7 +492,7 @@
         <div class="max-w-6xl mx-auto px-4">
           <div class="text-center mb-10 reveal">
             <p class="font-jp font-bold text-lantern text-xs tracking-[0.35em]">カウンターのチャート</p>
-            <h2 class="font-display text-4xl sm:text-5xl mt-2 stroke-title">Live kitchen candles</h2>
+            <h2 class="font-display text-3xl sm:text-5xl mt-2 stroke-title px-2">Live kitchen candles</h2>
             <div class="chopstick w-40 mx-auto mt-5"></div>
             <p class="mt-5 text-cream/85">Dexscreener chart for $SUSHI on Solana. Pair updates when the CA is live.</p>
           </div>
@@ -499,12 +505,12 @@
                 <span class="w-3.5 h-3.5 rounded-full bg-wasabi"></span>
               </div>
               <span class="font-jp text-[10px] sm:text-xs text-cream tracking-widest">sushi cat counter · dexscreener</span>
-              <a href="https://dexscreener.com/solana/TBA" target="_blank" rel="noopener noreferrer" class="text-xs font-display text-lantern hover:underline">Open ↗</a>
+              <a href="https://dexscreener.com/solana/wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="text-xs font-display text-lantern hover:underline">Open ↗</a>
             </div>
             <iframe
               id="dexscreener-embed"
               title="$SUSHI Dexscreener chart"
-              src="https://dexscreener.com/solana/TBA?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15"
+              src="https://dexscreener.com/solana/wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump?embed=1&loadChartSettings=0&trades=0&tabs=0&info=0&chartLeftToolbar=0&chartTheme=dark&theme=dark&chartStyle=1&chartType=usd&interval=15"
               class="w-full h-[420px] sm:h-[560px] md:h-[640px] bg-black"
               allow="clipboard-write"
             ></iframe>
@@ -517,13 +523,13 @@
         <div class="max-w-6xl mx-auto px-4">
           <div class="text-center mb-12 reveal">
             <p class="font-jp font-bold text-lantern text-xs tracking-[0.35em]">常連席</p>
-            <h2 class="font-display text-4xl sm:text-5xl mt-2 stroke-title">Join the counter</h2>
+            <h2 class="font-display text-3xl sm:text-5xl mt-2 stroke-title px-2">Join the counter</h2>
             <div class="chopstick w-40 mx-auto mt-5"></div>
             <p class="mt-5 max-w-2xl mx-auto text-cream/85">The kitchen stays open. Come purr with the regulars.</p>
           </div>
 
           <div class="grid md:grid-cols-2 gap-6">
-            <a href="https://t.me/SushiCatPump" target="_blank" rel="noopener noreferrer" class="reveal rice-card group rounded-3xl p-8 flex items-center gap-5 hover:-translate-y-1 transition">
+            <a href="https://t.me/SushiCatPump" target="_blank" rel="noopener noreferrer" class="reveal rice-card group rounded-3xl p-6 sm:p-8 flex items-center gap-4 sm:gap-5 hover:-translate-y-1 transition">
               <img src="tg.png" alt="" class="w-16 h-16 rounded-full ring-4 ring-salmon group-hover:scale-110 transition" />
               <div>
                 <h3 class="font-display text-2xl">Telegram</h3>
@@ -531,7 +537,7 @@
                 <p class="mt-2 font-display text-salmon-deep">Join Telegram →</p>
               </div>
             </a>
-            <a href="https://x.com/SushiCatPump" target="_blank" rel="noopener noreferrer" class="reveal rice-card group rounded-3xl p-8 flex items-center gap-5 hover:-translate-y-1 transition" style="transition-delay:.08s">
+            <a href="https://x.com/SushiCatPump" target="_blank" rel="noopener noreferrer" class="reveal rice-card group rounded-3xl p-6 sm:p-8 flex items-center gap-4 sm:gap-5 hover:-translate-y-1 transition" style="transition-delay:.08s">
               <img src="x.png" alt="" class="w-16 h-16 rounded-full ring-4 ring-salmon bg-black group-hover:scale-110 transition" />
               <div>
                 <h3 class="font-display text-2xl">X / Twitter</h3>
@@ -560,8 +566,8 @@
           <div class="flex items-center gap-3">
             <a href="https://t.me/SushiCatPump" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-cream/70"><img src="tg.png" alt="Telegram" /></a>
             <a href="https://x.com/SushiCatPump" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-cream/70 bg-black"><img src="x.png" alt="X" /></a>
-            <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=TBA" target="_blank" rel="noopener noreferrer" class="font-display text-sm shine-btn px-4 py-2 rounded-full border border-rice/70">Buy Now</a>
-            <a href="https://dexscreener.com/solana/TBA" target="_blank" rel="noopener noreferrer" class="font-display text-sm bg-rice text-wood px-4 py-2 rounded-full">Chart</a>
+            <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="font-display text-sm shine-btn px-4 py-2 rounded-full border border-rice/70">Buy Now</a>
+            <a href="https://dexscreener.com/solana/wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump" target="_blank" rel="noopener noreferrer" class="font-display text-sm bg-rice text-wood px-4 py-2 rounded-full">Chart</a>
           </div>
         </div>
         <p class="text-center text-[11px] text-cream/50 px-4 pb-8 max-w-3xl mx-auto">
@@ -572,11 +578,11 @@
   </div>
 
   <div id="toast" class="fixed bottom-6 left-1/2 z-[90] bg-rice text-wood font-display px-5 py-2.5 rounded-full border-[3px] border-nori shadow-plate">
-    CA copied · TBA
+    CA copied · wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump
   </div>
 
   <script>
-    const CA = "TBA";
+    const CA = "wKnPvBvDJDWWF3ryK6QGCuJoJPxtQU9mxTAAv57pump";
     const toast = document.getElementById("toast");
     const copyBtn = document.getElementById("copy-ca");
     const menuBtn = document.getElementById("menu-btn");
