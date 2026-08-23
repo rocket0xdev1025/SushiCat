@@ -1,7 +1,0 @@
-2026/08/24-00:05:56.714 fc30 Reusing MANIFEST C:\Users\Tony\Downloads\SOL\SushiCat\_preview\chrome-profile2\Default\WebStorage\3\IndexedDB\indexeddb.leveldb/MANIFEST-000001
-2026/08/24-00:05:56.714 fc30 Recovering log #4
-2026/08/24-00:05:56.715 fc30 Reusing old log C:\Users\Tony\Downloads\SOL\SushiCat\_preview\chrome-profile2\Default\WebStorage\3\IndexedDB\indexeddb.leveldb/000004.log 
-2026/08/24-00:05:56.721 d874 Level-0 table #8: started
-2026/08/24-00:05:56.723 d874 Level-0 table #8: 3828 bytes OK
-2026/08/24-00:05:56.724 d874 Delete type=0 #4
-2026/08/24-00:05:56.725 d8c4 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
